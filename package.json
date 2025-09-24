@@ -6,6 +6,7 @@
         "core-js": "^3.38.0",
         "regenerator-runtime": "^0.13.9",
         "sass-loader": "^16.0.5",
+        "tailwindcss": "^4.1.13",
         "webpack": "^5.74.0",
         "webpack-cli": "^5.1.0"
     },
@@ -21,5 +22,22 @@
         "@popperjs/core": "^2.11.8",
         "bootstrap": "^5.3.8",
         "sass": "^1.92.1"
-    }
+    },
+    "name": "gktest",
+    "version": "1.0.0",
+    "description": "\"# task-hive\"",
+    "main": "webpack.config.js",
+    "directories": {
+        "test": "tests"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/claszumere/task-hive.git"
+    },
+    "keywords": [],
+    "author": "",
+    "bugs": {
+        "url": "https://github.com/claszumere/task-hive/issues"
+    },
+    "homepage": "https://github.com/claszumere/task-hive#readme"
 }
