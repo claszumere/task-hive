@@ -1,0 +1,37 @@
+{% extends 'base.html.twig' %}
+{% block title %}Welcome to TaskHive{% endblock %}
+
+{% block body %}
+<div class="text-center py-5 bg-light rounded shadow-sm">
+    <h1 class="fw-bold">Welcome to <span class="text-warning">TaskHive</span></h1>
+    <p class="lead mb-4">A Freelance Job Platform Where Skills Meet Opportunities 🚀</p>
+    <a href="{{ path('services') }}" class="btn btn-primary btn-lg">Explore Our Services</a>
+</div>
+
+<div class="row text-center mt-5">
+    <div class="col-md-4">
+        <div class="card shadow-sm border-0">
+            <div class="card-body">
+                <h5 class="card-title">For Freelancers</h5>
+                <p class="card-text">Find opportunities, showcase your skills, and earn globally.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mt-3 mt-md-0">
+        <div class="card shadow-sm border-0">
+            <div class="card-body">
+                <h5 class="card-title">For Clients</h5>
+                <p class="card-text">Get your tasks done quickly with trusted professionals.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mt-3 mt-md-0">
+        <div class="card shadow-sm border-0">
+            <div class="card-body">
+                <h5 class="card-title">Safe Transactions</h5>
+                <p class="card-text">With escrow payments, everyone stays protected.</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
